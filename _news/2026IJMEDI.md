@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our Instance SHIELD paper has been accepted at [International Journal of Medical Informatics](https://www.sciencedirect.com/journal/international-journal-of-medical-informatics/about/insights)!
+Our Instance SHIELD paper has been accepted at [International Journal of Medical Informatics](https://www.sciencedirect.com/journal/international-journal-of-medical-informatics)!
