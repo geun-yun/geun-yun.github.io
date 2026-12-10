@@ -29,7 +29,7 @@ latest_posts:
 
 I was born in South Korea, where I spent my early childhood, before moving to Australia in 2014. Since then, I have lived in several places, including the Gold Coast, Townsville, Canberra, and now Sydney.
 
-At the end of 2025, I completed Bachelor of Advanced Computing (Research and Development) (Honours) at the Australian National University (ANU) under the supervision of [Prof. Hanna Suominen](https://researchportalplus.anu.edu.au/en/persons/hanna-suominen) and [Prof. Amanda Barnard AM](https://comp.anu.edu.au/people/amanda-barnard/). I am currently pursuing a PhD in Computer Science under the supervision of [Dr. Shahadat Uddin](https://profiles.sydney.edu.au/shahadat.uddin) at the University of Sydney (USyd) and working as a teaching assistant at both ANU and USyd.
+At the end of 2025, I completed Bachelor of Advanced Computing (Research and Development) (Honours) at the Australian National University (ANU) under the supervision of [Prof. Hanna Suominen](https://researchportalplus.anu.edu.au/en/persons/hanna-suominen) and [Prof. Amanda Barnard AM](https://findanexpert.unimelb.edu.au/profile/190632-amanda-barnard). I am currently pursuing a PhD in Computer Science under the supervision of [Dr. Shahadat Uddin](https://profiles.sydney.edu.au/shahadat.uddin) at the University of Sydney (USyd) and working as a teaching assistant at both ANU and USyd.
 
 In my free time, I enjoy playing boardgames, and try to stay active with some [exercise](https://www.strava.com/athletes/159175881).  
 
