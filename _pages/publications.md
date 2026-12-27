@@ -7,6 +7,7 @@ nav_order: 3
 ---
 
 <!-- _pages/publications.md -->
+
 {% include bib_search.liquid %}
 
 <!-- Filters use the existing bibliography data and leave Scholar's cards untouched. -->
