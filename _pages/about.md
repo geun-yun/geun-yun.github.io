@@ -33,4 +33,4 @@ At the end of 2025, I completed Bachelor of Advanced Computing (Research and Dev
 
 In my free time, I enjoy playing boardgames, and try to stay active with some [exercise](https://www.strava.com/athletes/159175881).  
 
-<u>Research area of interest</u>: Explainable AI, algorithmic fairness at group and individual levels, graph machine learning, and health informatics. My research aims to develop transparent and equitable machine-learning methods.
+<u>Research area of interest</u>: Explainable AI, algorithmic fairness at group and individual levels, graph machine learning, and health informatics. I study how to tell whether machine learning models treat similar people consistently, and how much we can trust the measures we use to judge fairness. [Explore my research]({{ '/research/' | relative_url }}).
