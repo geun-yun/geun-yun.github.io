@@ -343,6 +343,30 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+@media (min-width: 576px) and (max-width: 959px) {
+  #navbar .nav-link {
+    padding-inline: 0.35rem;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+
+  #navbar .navbar-brand {
+    font-size: 1rem;
+    margin-right: 0.5rem;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  #navbar .navbar-brand {
+    display: none;
+  }
+
+  #navbar .nav-link {
+    padding-inline: 0.25rem;
+    font-size: 0.825rem;
+  }
+}
+
 .navbar-toggler {
   .icon-bar {
     display: block;

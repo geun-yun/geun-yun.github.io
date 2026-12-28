@@ -2,7 +2,7 @@
 {% include metadata.liquid %}
 
 <!-- Bootstrap & MDB -->
-<link rel="stylesheet" href="{{ '/assets/css/bootstrap.min.css' | relative_url | bust_file_cache }}">
+<link rel="stylesheet" href="{{ '/assets/css/bootstrap.min.css' | relative_url | bust_file_cache }}&amp;nav=sm">
 <link
   rel="stylesheet"
   href="{{ site.third_party_libraries.mdb.url.css }}"
@@ -60,16 +60,26 @@
 
 {%- comment -%} Favicons for light/dark mode {%- endcomment -%}
 <!-- Baseline (system preference) -->
-<link rel="icon" type="image/png"
-      href="{{ '/assets/img/favicon-light.png' | relative_url | bust_file_cache }}"
-      media="(prefers-color-scheme: light)">
-<link rel="icon" type="image/png"
-      href="{{ '/assets/img/favicon-dark.png'  | relative_url | bust_file_cache }}"
-      media="(prefers-color-scheme: dark)">
+<link
+  rel="icon"
+  type="image/png"
+  href="{{ '/assets/img/favicon-light.png' | relative_url | bust_file_cache }}"
+  media="(prefers-color-scheme: light)"
+>
+<link
+  rel="icon"
+  type="image/png"
+  href="{{ '/assets/img/favicon-dark.png'  | relative_url | bust_file_cache }}"
+  media="(prefers-color-scheme: dark)"
+>
 
 <!-- JS-controlled favicon (always last so it wins) -->
-<link id="dynamic-favicon" rel="icon" type="image/png"
-      href="{{ '/assets/img/favicon-light.png' | relative_url | bust_file_cache }}">
+<link
+  id="dynamic-favicon"
+  rel="icon"
+  type="image/png"
+  href="{{ '/assets/img/favicon-light.png' | relative_url | bust_file_cache }}"
+>
 
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url | bust_css_cache }}">
 <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
@@ -90,7 +100,7 @@
     // Live favicon switcher (system + al-folio toggle)
     (function () {
       const LIGHT = "{{ '/assets/img/favicon-light.png' | relative_url | bust_file_cache }}";
-      const DARK  = "{{ '/assets/img/favicon-dark.png'  | relative_url | bust_file_cache }}";
+      const DARK = "{{ '/assets/img/favicon-dark.png'  | relative_url | bust_file_cache }}";
 
       function ensureLastIconLink() {
         const head = document.head || document.getElementsByTagName('head')[0];
@@ -188,39 +198,57 @@
 
 {% if page.images %}
   {% if page.images.compare %}
-    <link defer rel="stylesheet"
-          href="{{ site.third_party_libraries.img-comparison-slider.url.css }}"
-          integrity="{{ site.third_party_libraries.img-comparison-slider.integrity.css }}"
-          crossorigin="anonymous">
+    <link
+      defer
+      rel="stylesheet"
+      href="{{ site.third_party_libraries.img-comparison-slider.url.css }}"
+      integrity="{{ site.third_party_libraries.img-comparison-slider.integrity.css }}"
+      crossorigin="anonymous"
+    >
   {% endif %}
   {% if page.images.lightbox2 %}
-    <link defer rel="stylesheet"
-          href="{{ site.third_party_libraries.lightbox2.url.css }}"
-          integrity="{{ site.third_party_libraries.lightbox2.integrity.css }}"
-          crossorigin="anonymous">
+    <link
+      defer
+      rel="stylesheet"
+      href="{{ site.third_party_libraries.lightbox2.url.css }}"
+      integrity="{{ site.third_party_libraries.lightbox2.integrity.css }}"
+      crossorigin="anonymous"
+    >
   {% endif %}
   {% if page.images.photoswipe %}
-    <link defer rel="stylesheet"
-          href="{{ site.third_party_libraries.photoswipe.url.css }}"
-          crossorigin="anonymous">
+    <link
+      defer
+      rel="stylesheet"
+      href="{{ site.third_party_libraries.photoswipe.url.css }}"
+      crossorigin="anonymous"
+    >
   {% endif %}
   {% if page.images.slider %}
-    <link defer rel="stylesheet"
-          href="{{ site.third_party_libraries.swiper.url.css }}"
-          integrity="{{ site.third_party_libraries.swiper.integrity.css }}"
-          crossorigin="anonymous">
+    <link
+      defer
+      rel="stylesheet"
+      href="{{ site.third_party_libraries.swiper.url.css }}"
+      integrity="{{ site.third_party_libraries.swiper.integrity.css }}"
+      crossorigin="anonymous"
+    >
   {% endif %}
   {% if page.images.spotlight %}
-    <link defer rel="stylesheet"
-          href="{{ site.third_party_libraries.spotlight.url.css }}"
-          integrity="{{ site.third_party_libraries.spotlight.integrity.css }}"
-          crossorigin="anonymous">
+    <link
+      defer
+      rel="stylesheet"
+      href="{{ site.third_party_libraries.spotlight.url.css }}"
+      integrity="{{ site.third_party_libraries.spotlight.integrity.css }}"
+      crossorigin="anonymous"
+    >
   {% endif %}
   {% if page.images.venobox %}
-    <link defer rel="stylesheet"
-          href="{{ site.third_party_libraries.venobox.url.css }}"
-          integrity="{{ site.third_party_libraries.venobox.integrity.css }}"
-          crossorigin="anonymous">
+    <link
+      defer
+      rel="stylesheet"
+      href="{{ site.third_party_libraries.venobox.url.css }}"
+      integrity="{{ site.third_party_libraries.venobox.integrity.css }}"
+      crossorigin="anonymous"
+    >
   {% endif %}
 {% endif %}
 
