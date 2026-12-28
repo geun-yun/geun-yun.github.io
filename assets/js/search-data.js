@@ -37,13 +37,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
-        },{id: "nav-early-research",
-          title: "Early research",
-          description: "A collection of early research works (IB Extended Essay, IB Math IA, simple literature review, etc.)",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/early-research/";
-          },
         },{id: "news-i-am-excited-to-announce-the-launch-of-my-personal-academic-portfolio-website-here-i-will-mainly-share-updates-on-my-research-projects-and-publications",
           title: 'I am excited to announce the launch of my personal academic portfolio website!...',
           description: "",
